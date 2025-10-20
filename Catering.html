@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project-2 Restaurant Sederhana menu</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body
+    class="min-h-screen bg-neutral-100 text-slate-950 scroll-smooth md:scroll-auto"
+  >
+    <header class="bg-neutral-100 shadow-md fixed top-0 left-0 w-full z-50">
+      <section
+        class="max-w-7xl mx-auto p-4 flex justify-between items-center sm:max-w-xl"
+      >
+        <img
+          class="w-32 sm:w-40"
+          src="./logo-resto.jpg"
+          alt="Logo"
+          data-aos="fade-down-right"
+        />
+        <nav class="hidden sm:flex space-x-8 text-lg">
+          <a href="/index.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Home</a
+          >
+          <a href="/menu.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Menu</a
+          >
+          <a href="/Catering.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Catering</a
+          >
+          <a href="/Kontak.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Kontak</a
+          >
+        </nav>
+        <button
+          id="mobile-open-button"
+          class="text-3xl sm:hidden focus:outline-none"
+        >
+          &#9776;
+        </button>
+      </section>
+    </header>
+
+    <main class="pt-28 mt-14 px-4 sm:px-8">
+      <h1 class="text-5xl font-bold sm:text-center sm:pl-0 mt-4">
+        Paket Catering
+      </h1>
+      <!-- Flex pertama -->
+      <section
+        class="max-w-5xl mx-auto mb-4 flex justify-center items-center py-12 px-4 sm:py-0 scroll-mt-20"
+      >
+        <div
+          class="xl:flex xl:flex-row xl:justify-between sm:flex sm:flex-col sm:justify-center gap-8"
+          data-aos="fade-down-left"
+        >
+          <!-- item pertama -->
+          <div
+            class="border-1 border-black flex flex-col items-center w-96 h-auto p-6 sm:w-56 sm:h-auto transition-all duration-300 hover:scale-105 hover:shadow-lg"
+          >
+            <h2
+              class="text-5xl text-center text-neural-950 mb-2 font-extrabold"
+            >
+              Paket I
+            </h2>
+            <hr class="w-1/2 border-1 border-black" />
+            <p class="my-4 text-center font-medium text-2xl text-neutral-500">
+              <span class="font-extrabold text-3xl">Rp</span>/Box
+            </p>
+            <div class="px-4">
+              <p class="text-center font-bold mb-4">
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nasi <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daging Rendang <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sayur Nangka <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daun Pepaya <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sambal <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Timun <br />
+              </p>
+              <button
+                class="w-full rounded-md p-2 bg-green-600 text-white flex items-center justify-center transition duration-300 hover:bg-white hover:text-green-600 hover:outline-2 hover:outline-green-600"
+                type="button"
+              >
+                <i class="fa-brands fa-whatsapp mr-1 text-2xl"></i>
+                <a
+                  class="font-bold text-lg hover:text-green-600"
+                  href="https://wa.me/6281289999999"
+                >
+                  Pesan
+                </a>
+              </button>
+            </div>
+          </div>
+          <!-- item Kedua -->
+          <div
+            class="border-1 border-black flex flex-col items-center w-96 h-auto p-6 sm:w-56 sm:h-auto transition-all duration-300 hover:scale-105 hover:shadow-lg"
+          >
+            <h2
+              class="text-5xl text-center text-neural-950 mb-2 font-extrabold"
+            >
+              Paket II
+            </h2>
+            <hr class="w-1/2 border-1 border-black" />
+            <p class="my-4 text-center font-medium text-2xl text-neutral-500">
+              <span class="font-extrabold text-3xl">Rp</span>/Box
+            </p>
+            <div class="px-4">
+              <p class="text-center font-bold mb-4">
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nasi <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daging Rendang <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sayur Nangka <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daun Pepaya <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sambal <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Timun <br />
+              </p>
+              <button
+                class="w-full rounded-md p-2 bg-green-600 text-white flex items-center justify-center transition duration-300 hover:bg-white hover:text-green-600 hover:outline-2 hover:outline-green-600"
+                type="button"
+              >
+                <i class="fa-brands fa-whatsapp mr-1 text-2xl"></i>
+                <a
+                  class="font-bold text-lg hover:text-green-600"
+                  href="https://wa.me/6281289999999"
+                >
+                  Pesan
+                </a>
+              </button>
+            </div>
+          </div>
+          <!-- item ketiga -->
+          <div
+            class="border-1 border-black flex flex-col items-center w-96 h-auto p-6 sm:w-56 sm:h-auto transition-all duration-300 hover:scale-105 hover:shadow-lg"
+          >
+            <h2
+              class="text-5xl text-center text-neural-950 mb-2 font-extrabold"
+            >
+              Paket III
+            </h2>
+            <hr class="w-1/2 border-1 border-black" />
+            <p class="my-4 text-center font-medium text-2xl text-neutral-500">
+              <span class="font-extrabold text-3xl">Rp</span>/Box
+            </p>
+            <div class="px-4">
+              <p class="text-center font-bold mb-4">
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nasi <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daging Rendang <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sayur Nangka <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daun Pepaya <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sambal <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Timun <br />
+              </p>
+              <button
+                class="w-full rounded-md p-2 bg-green-600 text-white flex items-center justify-center transition duration-300 hover:bg-white hover:text-green-600 hover:outline-2 hover:outline-green-600"
+                type="button"
+              >
+                <i class="fa-brands fa-whatsapp mr-1 text-2xl"></i>
+                <a
+                  class="font-bold text-lg hover:text-green-600"
+                  href="https://wa.me/6281289999999"
+                >
+                  Pesan
+                </a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flex kedua -->
+      <section
+        class="max-w-5xl mx-auto mb-4 flex justify-center items-center py-12 px-4 sm:py-0 scroll-mt-20"
+      >
+        <div
+          class="xl:flex xl:flex-row xl:justify-between sm:flex sm:flex-col sm:justify-center gap-8"
+        >
+          <!-- item pertama -->
+          <div
+            class="border-1 border-black flex flex-col items-center w-96 h-auto p-6 sm:w-56 sm:h-auto transition-all duration-300 hover:scale-105 hover:shadow-lg"
+            data-aos="fade-down-right"
+          >
+            <h2
+              class="text-5xl text-center text-neural-950 mb-2 font-extrabold"
+            >
+              Paket IV
+            </h2>
+            <hr class="w-1/2 border-1 border-black" />
+            <p class="my-4 text-center font-medium text-2xl text-neutral-500">
+              <span class="font-extrabold text-3xl">Rp</span>/Box
+            </p>
+            <div class="px-4">
+              <p class="text-center font-bold mb-4">
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nasi <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daging Rendang <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sayur Nangka <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daun Pepaya <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sambal <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Timun <br />
+              </p>
+              <button
+                class="w-full rounded-md p-2 bg-green-600 text-white flex items-center justify-center transition duration-300 hover:bg-white hover:text-green-600 hover:outline-2 hover:outline-green-600"
+                type="button"
+              >
+                <i class="fa-brands fa-whatsapp mr-1 text-2xl"></i>
+                <a
+                  class="font-bold text-lg hover:text-green-600"
+                  href="https://wa.me/6281289999999"
+                >
+                  Pesan
+                </a>
+              </button>
+            </div>
+          </div>
+          <!-- item Kedua -->
+          <div
+            class="border-1 border-black flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105 hover:shadow-lg"
+            data-aos="fade-down-left"
+          >
+            <h2
+              class="text-5xl text-center text-neural-950 mb-2 font-extrabold"
+            >
+              Paket V
+            </h2>
+            <hr class="w-1/2 border-1 border-black" />
+            <p class="my-4 text-center font-medium text-2xl text-neutral-500">
+              <span class="font-extrabold text-3xl">Rp</span>/Box
+            </p>
+            <div class="px-4">
+              <p class="text-center font-bold mb-4">
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nasi <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daging Rendang <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sayur Nangka <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Daun Pepaya <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sambal <br />
+                <span class="font-bold text-2xl text-green-500"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Timun <br />
+              </p>
+              <button
+                class="w-full rounded-md p-2 bg-green-600 text-white flex items-center justify-center transition duration-300 hover:bg-white hover:text-green-600 hover:outline-2 hover:outline-green-600"
+                type="button"
+              >
+                <i class="fa-brands fa-whatsapp mr-1 text-2xl"></i>
+                <a class="font-bold text-lg" href="https://wa.me/6281289999999">
+                  Pesan
+                </a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="max-w-full mx-auto mt-12 bg-neutral-600 text-neutral-100 lg:max-w-5xl md:max-w-3xl sm:max-w-2xl"
+    >
+      <div class="flex justify-between items-center h-64 p-12">
+        <div
+          class="flex items-center lg:space-x-42 md:space-x-32 sm:space-x-12"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15865.384473876544!2d106.9043762871582!3d-6.218005900000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698ca8bb09574d%3A0xb9fdaf09a1dd1480!2sRm%20Sederhana!5e0!3m2!1sid!2sid!4v1740481679130!5m2!1sid!2sid"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="md:w-64 md:h-48 rounded-lg shadow-md border-2 border-gray-400 sm:w-48 sm:h-38"
+          ></iframe>
+
+          <div class="flex items-center space-x-24">
+            <div class="flex flex-col items-center">
+              <div
+                class="text-5xl text-neutral-900 hover:text-neutral-100 transition delay-75 duration-300"
+              >
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="w-24 border-b-2 border-gray-300 my-4"></div>
+
+              <h2 class="text-md font-semibold">Lokasi Cabang Kami</h2>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="flex justify-center items-center space-y-12 lg:gap-26 md:gap-24 sm:gap-12 sm:pt-4"
+        >
+          <p class="text-sm text-gray-300 space-x-12 sm:pt-30">
+            &copy; 2025 Mhafidh
+          </p>
+
+          <div
+            class="flex flex-col items-center space-x-4 hover:text-green-400 transition duration-300 sm:pt-4"
+          >
+            <div class="lg:text-6xl sm:text-5xl">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h2 class="text-xl font-semibold sm:text-lg sm:my-4">
+              Kontak Kami
+            </h2>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/a162930bfb.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

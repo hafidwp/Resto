@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project-2 Restaurant Sederhana menu</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body
+    class="min-h-screen bg-neutral-100 text-slate-950 dark:bg-black dark:text-white scroll-smooth md:scroll-auto"
+  >
+    <header class="bg-neutral-100 shadow-md fixed top-0 left-0 w-full z-50">
+      <section
+        class="max-w-7xl mx-auto p-4 flex justify-between items-center sm:max-w-xl"
+      >
+        <img
+          class="w-32 sm:w-40"
+          src="./logo-resto.jpg"
+          alt="Logo"
+          data-aos="fade-down-right"
+        />
+        <nav class="hidden sm:flex space-x-8 text-lg">
+          <a href="/index.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Home</a
+          >
+          <a href="/menu.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Menu</a
+          >
+          <a href="/Catering.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Catering</a
+          >
+          <a href="/Kontak.html" class="text-[#A36D3E] hover:text-[#3E4BA3]"
+            >Kontak</a
+          >
+        </nav>
+        <button
+          id="mobile-open-button"
+          class="text-3xl sm:hidden focus:outline-none"
+        >
+          &#9776;
+        </button>
+      </section>
+    </header>
+
+    <main class="pt-28 mt-14 px-4 sm:px-8">
+      <h1 class="text-5xl font-bold text-center" data-aos="fade-down">Menu</h1>
+      <!-- Flex pertama -->
+      <section
+        class="max-w-5xl mx-auto my-4 flex justify-center items-center py-12 px-4 sm:py-0 scroll-mt-20"
+      >
+        <div
+          class="xl:flex xl:flex-row xl:justify-between xl:items-center sm:flex sm:flex-col"
+        >
+          <!-- item pertama -->
+          <div
+            class="flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105"
+            data-aos="fade-right"
+          >
+            <h2 class="text-3xl text-center text-amber-300 font-extrabold">
+              Ayam
+            </h2>
+            <div class="border-2 border-black p-4 mt-2">
+              <img
+                class="w-full mx-auto rounded-lg"
+                src="../src/img/ayam-bakar.jpeg"
+                alt="ayam bakar"
+              />
+              <p class="text-left font-bold my-4">
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Goreng Bumbu Lengkuas <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Bakar Manday Sambal Seruit <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Bakar Madu <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Tulang Lunak <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Taliwang <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Ayam Bumbu Kecap <br />
+              </p>
+            </div>
+          </div>
+          <!-- item Kedua -->
+          <div
+            class="flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105"
+            data-aos="fade-down"
+          >
+            <h2 class="text-3xl text-center text-amber-300 font-extrabold">
+              Daging
+            </h2>
+            <div class="border-2 border-black p-4 mt-2">
+              <img
+                class="w-full mx-auto"
+                src="../src/img/rendang.jpg"
+                alt="Daging"
+              />
+              <p class="text-left font-bold my-4">
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Rendang <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Tumis Sapi Pedas <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Oseng Mercon <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Dendeng <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sapi lada hitam <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sop tulang sapi <br />
+              </p>
+            </div>
+          </div>
+          <!-- item ketiga -->
+          <div
+            class="flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105"
+            data-aos="fade-left"
+          >
+            <h2 class="text-3xl text-center text-amber-300 font-extrabold">
+              Ikan
+            </h2>
+            <div class="border-2 border-black p-4 mt-2">
+              <img
+                class="w-full mx-auto"
+                src="../src/img/bawal-pesmol.jpg"
+                alt="Ikan"
+              />
+              <p class="text-left font-bold my-4">
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Bawal pesmol <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Mujaer Goreng <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Tuna Bakar <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Sop Kakap <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Nila pesmol <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Tongkol asem padeh <br />
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flex kedua -->
+      <section
+        class="max-w-5xl mx-auto my-4 flex justify-center items-center py-12 px-4 sm:py-0 scroll-mt-20"
+      >
+        <div
+          class="xl:flex xl:flex-row xl:justify-between xl:items-center sm:flex sm:flex-col"
+        >
+          <!-- item pertama -->
+          <div
+            class="flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105"
+            data-aos="fade-right"
+          >
+            <h2 class="text-3xl text-center text-amber-300 font-extrabold">
+              Cemilan
+            </h2>
+            <div class="border-2 border-black p-4 mt-2">
+              <img
+                class="w-full mx-auto rounded-lg"
+                src="../src/img/Cemilan.jpg"
+                alt="Cemilan"
+              />
+              <p class="text-left font-bold my-4">
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Roti Canai <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Pancong <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Roti Bakar <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Corndog <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Martabak Telur <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Martabak Manis <br />
+              </p>
+            </div>
+          </div>
+          <!-- item Kedua -->
+          <div
+            class="flex flex-col items-center w-96 h-auto p-6 transition-all duration-300 hover:scale-105"
+            data-aos="fade-left"
+          >
+            <h2 class="text-3xl text-center text-amber-300 font-extrabold">
+              Minuman
+            </h2>
+            <div class="border-2 border-black p-4 mt-2">
+              <img
+                class="w-full mx-auto"
+                src="../src/img/Juice.jpg"
+                alt="Minuman"
+              />
+              <p class="text-left font-bold my-4">
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Jus Mangga <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Jus Alpukat <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Air Mineral <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Kopi <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Teh manis <br />
+                <span class="font-semibold"
+                  ><i class="fa-solid fa-check"></i
+                ></span>
+                Susu Soda Gembira<br />
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="max-w-full mx-auto mt-12 bg-neutral-600 text-neutral-100 lg:max-w-5xl md:max-w-3xl sm:max-w-2xl"
+    >
+      <div class="flex justify-between items-center h-64 p-12">
+        <div
+          class="flex items-center lg:space-x-42 md:space-x-32 sm:space-x-12"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15865.384473876544!2d106.9043762871582!3d-6.218005900000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698ca8bb09574d%3A0xb9fdaf09a1dd1480!2sRm%20Sederhana!5e0!3m2!1sid!2sid!4v1740481679130!5m2!1sid!2sid"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="md:w-64 md:h-48 rounded-lg shadow-md border-2 border-gray-400 sm:w-48 sm:h-38"
+          ></iframe>
+
+          <div class="flex items-center space-x-24">
+            <div class="flex flex-col items-center">
+              <div
+                class="text-5xl text-neutral-900 hover:text-neutral-100 transition delay-75 duration-300"
+              >
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="w-24 border-b-2 border-gray-300 my-4"></div>
+
+              <h2 class="text-md font-semibold">Lokasi Cabang Kami</h2>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="flex justify-center items-center space-y-12 lg:gap-26 md:gap-24 sm:gap-12 sm:pt-4"
+        >
+          <p class="text-sm text-gray-300 space-x-12 sm:pt-30">
+            &copy; 2025 Mhafidh
+          </p>
+
+          <div
+            class="flex flex-col items-center space-x-4 hover:text-green-400 transition duration-300 sm:pt-4"
+          >
+            <div class="lg:text-6xl sm:text-5xl">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <h2 class="text-xl font-semibold sm:text-lg sm:my-4">
+              Kontak Kami
+            </h2>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/a162930bfb.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
